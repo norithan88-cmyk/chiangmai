@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T01:31:29.592Z",
+  "updated_at": "2026-12-26T01:28:18.913Z",
   "source_name": "Air4Thai（タイ公害管理局 公式API）",
   "source_url": "https://air4thai.pcd.go.th/services/getNewAQI_JSON.php",
   "stations": [
@@ -10,7 +10,7 @@
       "area_en": "Chang Phueak, Meuang, Chiang Mai",
       "lat": 18.840732,
       "lon": 98.96978,
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "time": "08:00",
       "pm25_value": 29.4,
       "aqi": 68,
@@ -26,13 +26,13 @@
       "area_en": "Si Phum, Meuang, Chiang Mai",
       "lat": 18.7909333,
       "lon": 98.99,
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "time": "08:00",
-      "pm25_value": 23.3,
-      "aqi": 46,
+      "pm25_value": 26.1,
+      "aqi": 55,
       "aqi_level": {
-        "label": "普通",
-        "labelJa": "普通"
+        "label": "敏感な人は注意",
+        "labelJa": "敏感な人は屋外活動に注意"
       }
     }
   ]
